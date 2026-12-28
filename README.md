@@ -7,13 +7,14 @@ Formora is a free, browser-based form filler for PDF, Word, and image forms. It 
 ## At a glance
 
 - **Repository:** [officialhazim42/formora](https://github.com/officialhazim42/formora)
+- **Website:** [Formora on GitHub Pages](https://officialhazim42.github.io/formora/)
 - **Portfolio:** [haxim.vercel.app](https://haxim.vercel.app)
 - **Email:** [hazimbashir.dev@gmail.com](mailto:hazimbashir.dev@gmail.com)
 - **Languages:** English, Hindi, Bengali, Marathi, Tamil, Telugu, and Gujarati
 - **Price:** Free; no payments or sign-up
 - **Project format:** A single self-contained HTML page
 
-This repository contains the app source; a separate live deployment is not configured here.
+The app is published as a static GitHub Pages site from the `main` branch.
 
 ## Screenshots
 
@@ -99,12 +100,38 @@ Then visit <http://localhost:8000>. JavaScript must be enabled for the editor to
 
 The page provides a skip link, labeled controls, keyboard-operable editing tools, and responsive layouts for desktop and mobile screens. The interface is available in English, Hindi, Bengali, Marathi, Tamil, Telugu, and Gujarati. Some policy and contact content may be shown in English when a translation is not available.
 
+## Social sharing previews
+
+The page declares SEO, Open Graph, and Twitter/X metadata with the canonical Pages URL. The preview and icon files are committed at the repository root and are served over HTTPS:
+
+- [x] `og-image.png` - 1200 x 630 social preview image
+- [x] `favicon.ico` and `favicon-32x32.png` - browser icons
+- [x] `apple-touch-icon.png` - 180 x 180 home-screen icon
+
+Once the latest commit finishes deploying, these public asset URLs should be available:
+
+- <https://officialhazim42.github.io/formora/og-image.png>
+- <https://officialhazim42.github.io/formora/favicon.ico>
+- <https://officialhazim42.github.io/formora/favicon-32x32.png>
+- <https://officialhazim42.github.io/formora/apple-touch-icon.png>
+
+### Preview verification checklist
+
+1. Confirm each asset URL above opens over HTTPS and the OG image is 1200 x 630.
+2. Paste the website URL into a private WhatsApp chat to check the generated card. WhatsApp may cache previews; after a metadata change, wait for a recrawl or test with a fresh URL.
+3. Use the [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) to inspect and request a scrape, and the [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/) to refresh LinkedIn's preview.
+4. Paste the URL into Discord and X to confirm their cards display the title, description, and image. Scrapers can take time to refresh cached metadata.
+
 ## Repository contents
 
 ```text
 Formora/
 ├── index.html                 # App, styles, translations, and bundled libraries
 ├── README.md                  # Project and usage guide
+├── og-image.png               # 1200 x 630 Open Graph/Twitter preview
+├── favicon.ico
+├── favicon-32x32.png
+├── apple-touch-icon.png
 └── screenshots/
     ├── homepage.png
     └── contact-details.png
